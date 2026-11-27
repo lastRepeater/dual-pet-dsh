@@ -1,10 +1,10 @@
 # 第三方代码与素材
 
-本说明适用于 `v0.1.2` 公开预览版。角色素材按 CC BY-NC-SA 4.0（署名、非商业使用、以相同方式共享）。素材出处及修改如下。 [许可全文](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans)
+本说明适用于 `v0.1.2` 和 `v0.1.3-alpha.4` 公开预览版。角色素材按 CC BY-NC-SA 4.0（署名、非商业使用、以相同方式共享）。素材出处及修改见各节。 [许可全文](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans)
 
 ## 播放器和大肥鱼
 
-- 播放器来自 PC2005-cloud 的 `dsh-pet 0.4.3`，代码适用 MIT。Windows 独立包保留原版权和许可文件。 [上游仓库](https://github.com/PC2005-cloud/dsh-pet) · [MIT 许可](https://github.com/PC2005-cloud/dsh-pet/blob/v0.4.3/dsh-pet/LICENSE)
+- 播放器来自 PC2005-cloud 的 `dsh-pet`，代码适用 MIT。Windows 独立包自带 `0.4.3` 并保留原版权和许可文件。DSH 原生接口预览版复用用户已安装的播放器。 [上游仓库](https://github.com/PC2005-cloud/dsh-pet) · [MIT 许可](https://github.com/PC2005-cloud/dsh-pet/blob/v0.4.3/dsh-pet/LICENSE)
 - 大肥鱼原型「溟月」由上善无形设计，女仆鲸鱼娘造型由 ZipZipPipe 设计。随包播放动画来自 `dsh-pet` 原版。Windows 版的大肥鱼表情由本项目从原版 `吃白饭.webm`、`点击回应-开心跃动.webm`、`点击回应-傲娇生气.webm`、`原地小憩沉眠.webm` 截帧、缩放，托盘及通知图取自 `待机呼吸休闲.webm`。 [上游素材许可](https://github.com/PC2005-cloud/dsh-pet#许可) · [角色创作者声明](https://www.bilibili.com/opus/1247156596114456581)
 
 ## Gemini 猫娘
@@ -15,6 +15,8 @@
 ## 双宠联动
 
 发布者 lastRepeater 使用 Google Gemini 生成两只角色的哈气、交手与转身离场片段。参考帧取自 Aboutme Gemini 和原版 `dsh-pet` 大肥鱼的待机、移动动画，其作者与许可见上。公开版片段经抠像、裁切和转码为无声 WebM，并以同一 CC BY-NC-SA 4.0 许可共享。 [Gemini 视频帮助](https://support.google.com/gemini/answer/16126339) · [Google 生成内容条款](https://policies.google.com/terms#toc-your-content)
+
+原生接口预览中的退场动作分别裁自 Aboutme Gemini 和 `dsh-pet` 大肥鱼的「原地左转奔跑」，沿用各自的角色素材署名与许可。
 
 ## Windows 运行时
 
